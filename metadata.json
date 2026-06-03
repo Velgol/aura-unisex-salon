@@ -1,0 +1,6 @@
+{
+  "name": "Aura Unisex Salon",
+  "description": "Skin • Nails • Hair - Bengaluru's Premium Destination for Hair, Skin & Nail Care",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
