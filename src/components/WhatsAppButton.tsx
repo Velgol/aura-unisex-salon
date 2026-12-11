@@ -14,7 +14,7 @@ export default function WhatsAppButton() {
 
   const handleWhatsApp = () => {
     const text = encodeURIComponent('Hello Aura Unisex Salon, I am visiting your website and would like to learn more about seat availabilities or book a session!');
-    window.open(`https://wa.me/918904170567?text=${text}`, '_blank');
+    window.open(`https://wa.me/919019932311?text=${text}`, '_blank');
   };
 
   if (!visible) return null;
