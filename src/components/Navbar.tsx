@@ -80,9 +80,9 @@ export default function Navbar() {
             <span>Rajarajeshwari Nagar, Bengaluru</span>
           </div>
           <div className="flex items-center gap-4">
-            <a href="tel:+918904170567" className="hover:text-white transition-colors flex items-center gap-1">
+            <a href="tel:+919019932311" className="hover:text-white transition-colors flex items-center gap-1">
               <Phone className="w-3 h-3 text-[#D4AF37]" strokeWidth={2} />
-              +91 89041 70567
+              +91 90199 32311
             </a>
           </div>
         </div>
