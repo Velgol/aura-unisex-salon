@@ -12,7 +12,7 @@ export default function Contact() {
 
   const handleWhatsApp = () => {
     const text = encodeURIComponent('Hello Aura Unisex Salon, I would like to lock in a consultation or find your Rajarajeshwari Nagar location.');
-    window.open(`https://wa.me/918904170567?text=${text}`, '_blank');
+    window.open(`https://wa.me/919019932311?text=${text}`, '_blank');
   };
 
   return (
@@ -96,7 +96,7 @@ export default function Contact() {
                     Call: <a href="tel:+919019932311" className="text-white hover:text-[#D4AF37] transition-all font-medium">+91 90199 32311</a>
                   </p>
                   <p className="text-zinc-300 font-sans text-xs leading-relaxed">
-                    WhatsApp: <a href="https://wa.me/918904170567" target="_blank" rel="noopener noreferrer" className="text-white hover:text-[#D4AF37] transition-all font-medium">+91 90199 32311</a>
+                    WhatsApp: <a href="https://wa.me/919019932311" target="_blank" rel="noopener noreferrer" className="text-white hover:text-[#D4AF37] transition-all font-medium">+91 90199 32311</a>
                   </p>
                 </div>
               </div>
