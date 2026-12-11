@@ -15,7 +15,7 @@ export default function Hero() {
 
   const handleWhatsApp = () => {
     const text = encodeURIComponent('Hello Aura Unisex Salon, I would like to book a service or learn more about your packages.');
-    window.open(`https://wa.me/918904170567?text=${text}`, '_blank');
+    window.open(`https://wa.me/919019932311?text=${text}`, '_blank');
   };
 
   return (
