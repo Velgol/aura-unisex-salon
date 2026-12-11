@@ -59,7 +59,7 @@ export default function Footer() {
                 <Instagram className="w-4 h-4" />
               </a>
               <a 
-                href="tel:+918904170567"
+                href="tel:+919019932311"
                 className="w-9 h-9 rounded-full border border-zinc-800 bg-zinc-950 flex items-center justify-center text-zinc-400 hover:text-white hover:border-[#D4AF37] transition-all"
                 aria-label="Aura Salon Phone Touchpoint"
               >
