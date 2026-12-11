@@ -7,7 +7,7 @@ export default function Contact() {
   };
 
   const handleCall = () => {
-    window.open('tel:+918904170567');
+    window.open('tel:+919019932311');
   };
 
   const handleWhatsApp = () => {
@@ -93,10 +93,10 @@ export default function Contact() {
                     Direct Inquiries
                   </h4>
                   <p className="text-zinc-300 font-sans text-xs leading-relaxed">
-                    Call: <a href="tel:+918904170567" className="text-white hover:text-[#D4AF37] transition-all font-medium">+91 89041 70567</a>
+                    Call: <a href="tel:+919019932311" className="text-white hover:text-[#D4AF37] transition-all font-medium">+91 90199 32311</a>
                   </p>
                   <p className="text-zinc-300 font-sans text-xs leading-relaxed">
-                    WhatsApp: <a href="https://wa.me/918904170567" target="_blank" rel="noopener noreferrer" className="text-white hover:text-[#D4AF37] transition-all font-medium">+91 89041 70567</a>
+                    WhatsApp: <a href="https://wa.me/918904170567" target="_blank" rel="noopener noreferrer" className="text-white hover:text-[#D4AF37] transition-all font-medium">+91 90199 32311</a>
                   </p>
                 </div>
               </div>
