@@ -115,7 +115,7 @@ export default function BookAppointment() {
 - Time: ${formData.preferredTime}
 - Message: ${formData.message || 'None'}`;
 
-    const url = `https://wa.me/918904170567?text=${encodeURIComponent(msgText)}`;
+    const url = `https://wa.me/919019932311?text=${encodeURIComponent(msgText)}`;
     window.open(url, '_blank');
   };
 
@@ -238,7 +238,7 @@ export default function BookAppointment() {
                         name="phoneNumber"
                         value={formData.phoneNumber}
                         onChange={handleChange}
-                        placeholder="e.g. +91 90199 32311"
+                        placeholder="Enter your 10-digit mobile number"
                         className={`w-full px-4 py-3 bg-zinc-950 font-sans text-sm font-light text-white rounded-xl border ${
                           errors.phoneNumber ? 'border-red-500/70 focus:border-red-500' : 'border-zinc-800 focus:border-[#D4AF37]/50'
                         } focus:outline-none focus:ring-1 focus:ring-[#D4AF37]/20 transition-all duration-300 shadow-inner`}
